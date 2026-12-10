@@ -199,18 +199,9 @@ CODE ENDS
 END
 ```
 
-#### Output Table
-
-| MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
-| ----------------------- | ------------------------ |
-|                         |                          |
-
-#### Manual Calculations
-
-(Add your calculation here)
-
 ---
 ## OUTPUT FROM MASM SOFTWARE
+<img width="796" height="472" alt="mpmc_exp1" src="https://github.com/user-attachments/assets/9adcddd0-13ab-442d-ab26-3db3eec3d30e" />
 
 
 
